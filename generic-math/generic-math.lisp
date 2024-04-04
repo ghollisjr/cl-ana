@@ -95,11 +95,11 @@ etc."
 (defun sum (xs)
   "Convenience function for summing a list of values (it's reducing +
 across them)."
-  (reduce #'+ xs))
+  (if xs (reduce #'+ xs) 0))
 
 (defun product (xs)
   "Convenience function for multiplying a list of values"
-  (reduce #'* xs))
+  (if xs (reduce #'* xs) 1))
 
 (defmath add (x y)
   (:documentation "Binary addition function"))
