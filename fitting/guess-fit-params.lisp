@@ -34,6 +34,10 @@
                              &key (n 2) &allow-other-keys)
   (loop repeat n collecting 0d0))
 
+(defmethod guess-fit-params (data (fn (eql #'exponential))
+                             &key &allow-other-keys)
+  (list 1d0 1d0))
+
 (defmethod guess-fit-params (data (fn (eql #'gaussian))
                              &key &allow-other-keys)
   (let* ((alist (map->alist data)))
