@@ -31,6 +31,10 @@
    :normal-cdf-inv
    :uniform-cdf
    :uniform-cdf-inv
+   :binomial-pdf
+   :binomial-pdf-inv
+   :binomial-cdf
+   :binomial-cdf-inv
    ;; combinatorics:
    :factorial
    :npermutations
