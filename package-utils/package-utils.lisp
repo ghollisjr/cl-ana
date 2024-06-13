@@ -22,8 +22,8 @@
 (in-package :cl-ana.package-utils)
 
 (defun shadowing-use-package (from-package &optional to-package)
-  "shadowing-imports all the exported symbols from gmath into the
-  current package"
+  "shadowing-imports all the exported symbols from from-package into
+to-package (defaults to current package)."
   (let ((from-pac (find-package from-package))
 	(to-pac (if to-package
                     (find-package to-package)
