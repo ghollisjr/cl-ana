@@ -936,8 +936,8 @@ compressed storage, but alas."
                               (> total maxmem))
                    do (unload-target (pop cache))))
               (load-target id)
-              (setf (cdr (last cache))
-                    (list id)))))))))
+              (setf cache
+                    (nconc cache (list id))))))))))
 
 ;; Caching utility functions:
 
